@@ -78,11 +78,12 @@ body.scrolled.on-dark .nav{background:var(--dbg);box-shadow:0 1px 0 var(--dhair)
   radial-gradient(50% 60% at 18% 85%,rgba(120,72,40,.4),transparent 62%),
   radial-gradient(30% 30% at 85% 85%,rgba(168,91,50,.2),transparent 60%),var(--dbg);background-size:100% 100%;background-position:50% 50%}
 .hero-ring{position:absolute;width:140vmin;height:140vmin;border-radius:50%;border:1px solid rgba(193,74,36,.4);right:-30vmin;top:-20vmin;mask:linear-gradient(200deg,#000 40%,transparent 75%);-webkit-mask:linear-gradient(200deg,#000 40%,transparent 75%)}
-.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:end;width:100%;height:100vh}
-.hero-copy{will-change:transform,opacity;padding-bottom:18vh}
-.hero-copy .label{margin-bottom:28px}
-.hero-copy .lede{margin-top:30px}
-.hero-h{font-weight:500;font-size:clamp(44px,6.1vw,88px);letter-spacing:-.025em}
+.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,80px);align-items:end;width:100%;height:100vh}
+.hero-copy{will-change:transform,opacity;padding-bottom:clamp(104px,13vh,150px)}
+.hero-copy .label{margin-bottom:20px}
+.hero-copy .lede{margin-top:22px}
+.hero-copy .cta{margin-top:24px;gap:20px}
+.hero-h{font-weight:500;font-size:clamp(40px,4.4vw,64px);letter-spacing:-.025em}
 /* hero headline is readable on first load: no slide-up reveal, and the
    highlight is one clean rectangle (the marked phrase wraps, so the
    background lives on the whole line block, not on the wrapping mark) */
@@ -97,18 +98,18 @@ h2 .hl{font-weight:500}
   mask:linear-gradient(#000 82%,transparent 100%);-webkit-mask:linear-gradient(#000 82%,transparent 100%)}
 .tool{position:absolute;z-index:2;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dtext);background:rgba(33,26,20,.72);border:1px solid rgba(192,138,45,.45);backdrop-filter:blur(8px);padding:12px 18px;border-radius:12px;box-shadow:0 20px 40px -20px rgba(0,0,0,.8);will-change:transform;white-space:nowrap}
 .tool::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--bronze2);margin-right:10px;vertical-align:middle}
-.t1{left:-4%;top:22%;transform:rotate(-8deg)}
-.t2{right:-6%;top:28%;transform:rotate(6deg)}
+.t1{left:0;top:22%;transform:rotate(-8deg)}
+.t2{right:0;top:28%;transform:rotate(6deg)}
 .t3{left:4%;top:48%;transform:rotate(5deg)}
-.t4{right:-2%;top:54%;transform:rotate(-5deg)}
-.t5{left:-8%;top:70%;transform:rotate(-4deg)}
-.t6{right:-9%;top:74%;transform:rotate(7deg)}
+.t4{right:2%;top:54%;transform:rotate(-5deg)}
+.t5{left:0;top:70%;transform:rotate(-4deg)}
+.t6{right:0;top:74%;transform:rotate(7deg)}
 .hero-tag{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);pointer-events:none}
 .hero-tag .serif{font-size:clamp(36px,5vw,76px);line-height:1.05;color:var(--dtext);max-width:16ch}
-.proof{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:28px;padding-bottom:40px;border-top:1px solid var(--dhair);background:linear-gradient(transparent,rgba(33,26,20,.9))}
+.proof{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:20px;padding-bottom:24px;border-top:1px solid var(--dhair);background:linear-gradient(transparent,rgba(33,26,20,.9))}
 .proof div{display:flex;flex-direction:column;gap:6px}
 .proof span{font-size:13px;color:var(--dmuted)}
-.proof .num{font-size:clamp(34px,3.4vw,54px)}
+.proof .num{font-size:clamp(28px,2.6vw,40px)}
 
 .now-list{list-style:none;border-top:1px solid var(--hair)}
 .now-list li{display:grid;grid-template-columns:120px 1fr 160px;gap:32px;padding:40px 0;border-bottom:1px solid var(--hair);align-items:start}
@@ -131,7 +132,7 @@ h2 .hl{font-weight:500}
 .prod-card h3{font-family:var(--serif);font-size:clamp(20px,2vw,26px);color:var(--ink);margin:12px 0 18px}
 .show-more{margin-top:36px}
 .demo-more{margin-top:36px}
-.stack-line{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dmuted);margin-top:24px}
+.stack-line{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dmuted);margin-top:16px}
 .agentic .sys-grid{grid-template-columns:repeat(2,1fr)}
 .sys .tag a{color:var(--bronze2);text-decoration:underline;text-underline-offset:4px}
 .sys .tag a:hover{color:var(--dtext)}
@@ -365,16 +366,17 @@ dd{font-size:16px;color:var(--dmuted)}
   .case-hero{min-height:70vh;padding-top:140px}
 }
 @media (min-width:901px) and (max-height:820px){
-  .hero-copy{padding-bottom:3vh}
+  .hero-copy{padding-bottom:104px}
   .hero-copy .label{margin-bottom:10px}
-  .hero-h{font-size:clamp(40px,5.4vw,68px)}
-  .hero-copy .lede{margin-top:12px}
+  .hero-h{font-size:clamp(36px,4.6vw,56px)}
+  .hero-copy .lede{margin-top:12px;font-size:16px;line-height:1.55}
   .hero-copy .cta{margin-top:14px}
-  .hero-copy .stack-line{margin-top:12px}
+  .hero-copy .cta .btn{padding:13px 20px;font-size:14px}
+  .hero-copy .stack-line{display:none}
   .hero-cut .cut{height:80vh}
   .hero-tag{display:none}
-  .proof{padding-top:16px;padding-bottom:20px}
-  .proof .num{font-size:clamp(28px,2.6vw,40px)}
+  .proof{padding-top:14px;padding-bottom:16px}
+  .proof .num{font-size:26px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
