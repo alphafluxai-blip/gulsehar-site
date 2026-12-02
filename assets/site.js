@@ -32,6 +32,20 @@
   document.querySelectorAll('[data-theme]').forEach(function (s) { tio.observe(s); });
   addEventListener('scroll', function () { document.body.classList.toggle('scrolled', scrollY > 40); }, { passive: true });
 
+  var floatBtnEl = document.getElementById('voice-float-btn');
+  if (floatBtnEl) {
+    var floatHiddenBy = {};
+    var fio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { floatHiddenBy[e.target === footEl ? 'foot' : 'voice'] = e.isIntersecting; });
+      var hide = Object.keys(floatHiddenBy).some(function (k) { return floatHiddenBy[k]; });
+      document.body.classList.toggle('hide-voice-float', hide);
+    }, { rootMargin: '0px 0px -5% 0px' });
+    var footEl = document.querySelector('.foot');
+    var voiceEl = document.getElementById('voice-demo');
+    if (footEl) fio.observe(footEl);
+    if (voiceEl) fio.observe(voiceEl);
+  }
+
   if (!hasGsap || reduced) return;
 
   if (document.querySelector('.hero') && desktop()) {
